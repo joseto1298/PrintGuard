@@ -28,6 +28,34 @@
       }
     },
     {
+      "id": "klipper-bridge",
+      "name": "Klipper bridge",
+      "description": "Calls a custom Klipper macro when PrintGuard raises a sustained defect alert. Each monitor has its own switch, Moonraker URL, macro and cooldown, plus a test button.",
+      "author": "joseto1298",
+      "version": "1.8.2",
+      "min_printguard": "3.0.0",
+      "icon": "icon.png",
+      "media": [],
+      "permissions": [
+        "state:read",
+        "notify",
+        "net",
+        "net:local"
+      ],
+      "surfaces": [
+        "settings"
+      ],
+      "platforms": [],
+      "repo": "oliverbravery/PrintGuard",
+      "path": "plugins/klipper-bridge",
+      "ref": "0a61a374f0f087056ae1d875b28ed968f51d26ee",
+      "digests": {
+        "plugin.json": "080441a5c5b39296f2f40757f95f7dece9de9e8cffd707b90902fa5ae7ef784e",
+        "plugin.js": "c994998f4e431d98d1f1dacfc9ac05007de7317c0687950b30232e8153c64eee",
+        "worker.js": "313ad682173352593741b54298b1eec68d509b924c69f24f7192e739f5b2984c"
+      }
+    },
+    {
       "id": "picture-in-picture",
       "name": "Picture in picture",
       "description": "Puts a button on every monitor that floats its camera above your other windows.",
