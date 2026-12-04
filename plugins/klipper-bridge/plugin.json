@@ -1,0 +1,22 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oliverbravery/PrintGuard/main/plugins/plugin.schema.json",
+  "id": "klipper-bridge",
+  "name": "Klipper bridge",
+  "version": "1.8.2",
+  "min_printguard": "3.0.0",
+  "description": "Calls a custom Klipper macro when PrintGuard raises a sustained defect alert. Each monitor has its own switch, Moonraker URL, macro and cooldown, plus a test button.",
+  "author": "joseto1298",
+  "homepage": "https://github.com/joseto1298/printguard-klipper-bridge",
+  "icon": "icon.png",
+  "permissions": ["state:read", "net", "net:local", "notify"],
+  "reasons": {
+    "state:read": "To read monitor and printer details for the macro call.",
+    "net": "To call the Moonraker address you configure.",
+    "net:local": "Moonraker runs on the local network.",
+    "notify": "To confirm that the settings were saved and that a test was sent."
+  },
+  "urls": ["*://*/*"],
+  "events": ["alert", "http"],
+  "surfaces": ["settings"],
+  "tick_s": 5
+}
